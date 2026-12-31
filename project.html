@@ -144,6 +144,7 @@
     var DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>';
     var OPEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 6H5a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg>';
 
+    var DMG = 'Open the DMG file and drag the app to the Applications folder.';
     var UNSIGNED = 'Open the app. If macOS says it is from an unidentified developer, right-click the app (or Control-click), choose Open, then choose Open again.';
 
     var APPS = {
@@ -211,31 +212,34 @@
       },
       alesis: {
         name: 'Alesis SR-18 Editor', tag: 'Mac app', color: '#f59e0b', initial: 'A',
-        short: 'An editor and sound librarian for the Alesis SR-18 drum machine, so you can edit and keep your kits on a Mac.',
-        about: 'Alesis SR-18 Editor is an editor and sound librarian for the Alesis SR-18 drum machine. It lets you edit kits and keep your own kits on a Mac, instead of working only on the small screen of the machine.',
-        bullets: ['Edit Alesis SR-18 kits from the computer.', 'Keep your kits in a library on the Mac.'],
-        good: ['There is no download for this one yet.']
+        short: 'An editor for the Alesis SR-18 drum machine.',
+        about: 'Alesis SR-18 Editor is an editor for the Alesis SR-18 drum machine. I could not find the app files or the source for this one, so I cannot confirm more details yet.',
+        good: ['There is no download for this one yet.', 'No other details are confirmed yet.']
       },
       jv880: {
         name: 'Roland JV-880 Editor', tag: 'Mac app', icon: 'jv880.png',
-        short: 'An editor and librarian for the Roland JV-880 synth. Change sounds and store your own patches on a Mac.',
-        about: 'Roland JV-880 Editor is an editor and librarian for the Roland JV-880 synth. You can change sounds and store your own patches on a Mac.',
-        bullets: ['Edit Roland JV-880 sounds from the computer.', 'Store your own patches in a library.', 'Send patches to the synth.'],
-        good: ['The app is about 95 MB packed. That is over the 25 MB limit for one file on my download page, so there is no download button yet.']
+        short: 'An editor and librarian for the Roland JV-880 synth. Connect it to the synth to edit sounds, save patches and send them back.',
+        about: 'Roland JV-880 Editor is a patch editor and librarian for the Roland JV-880 synth (it also works with the JV-80). It connects to the synth over a MIDI interface. You can change patch settings on screen, receive patches and the full internal bank, save them as .syx files, load saved files, and send patches or a bank back to the synth.',
+        bullets: ['Connect to the JV-880 over a MIDI interface.', 'Receive the patch in the edit buffer, and receive or send all 64 internal patches.', 'Save patches and banks as .syx files and load them again.', 'Send changes live while you edit, or write a patch to one of the 64 internal slots.'],
+        install: ['Download the zip file and open it.', 'Drag JV-880 Editor to the Applications folder.', 'Connect the synth to a MIDI interface. Set it to Patch mode, System Exclusive on, and Edit off. Choose the MIDI input and output, enter the unit number, then press Connect MIDI.', UNSIGNED + ' This build is for Intel Macs. On an Apple silicon Mac, macOS may ask to install Rosetta the first time.'],
+        good: ['Version 1.0.0.', 'Needs macOS 11 or later, a MIDI interface and a JV-880 or JV-80 synth.', 'The app runs on its own. It needs no browser and no internet connection.', 'The zip is about 95 MB. It is hosted on catbox.moe because my own download page has a 25 MB limit for one file.'],
+        dl: { href: 'https://files.catbox.moe/mwohe0.zip', label: 'Download for Mac' }
       },
       timeclock: {
         name: 'Timeclock', tag: 'Web app', color: '#a78bfa', initial: 'T',
-        short: 'An employee time clock. People clock in and out, and managers print clean timesheets.',
-        about: 'Timeclock is a web app for small teams. People clock in and out from a browser, and managers print clean timesheets.',
-        bullets: ['People clock in and out from a browser.', 'Managers see who is on the clock.', 'Managers print clean timesheets.'],
-        good: ['There is no public link for this one yet.']
+        short: 'An employee time clock. People clock in and out from a browser, and managers fix punches and print pay-period reports.',
+        about: 'Timeclock is an employee time clock for a small business. It runs on a Mac in the office, and people clock in and out from a web browser on any computer, tablet or phone on the same network. No internet connection is needed.',
+        bullets: ['People clock in and out as many times as they need, and can take breaks.', 'Managers add and remove employee accounts and fix forgotten or wrong punches.', 'Managers add paid holidays and set break, rounding and overtime rules.', 'Pay-period reports show each day and a total per employee, with overtime and weekend or holiday pay.', 'Managers print the report or download a CSV for payroll.', 'A shared tablet page (kiosk) lets people clock in with a PIN.'],
+        good: ['There is no public link for this one yet.', 'It runs on the local network. The folder includes a Mac installer and a Docker setup.']
       },
       lanscanner: {
         name: 'Network Device Scanner', tag: 'Mac app', icon: 'lanscanner.png',
-        short: 'Shows the devices connected to your home network, so you can see what is online.',
-        about: 'Network Device Scanner looks at your home network and shows the devices that are connected to it, so you can see what is online.',
-        bullets: ['Shows the devices on your home network.', 'Lets you see what is online.'],
-        good: ['The app is about 55 MB packed. That is over the 25 MB limit for one file on my download page, so there is no download button yet.']
+        short: 'Shows every device on your home network with its address, hardware make and name.',
+        about: 'Network Device Scanner (LAN Scanner) looks at your local network and shows every device it can find on one page. It only shows what it can discover, and it says what it could not read and why.',
+        bullets: ['Shows each device with its IP address, MAC address, hardware vendor and hostnames.', 'Draws a network map from the real scan data.', 'Reads managed switch port tables over SNMP, plus LLDP/CDP neighbours.', 'Lets you add your own labels for devices (name, room, note).', 'Prints the network map and the device list.'],
+        install: ['Download the zip file and unzip it.', 'Open LAN Scanner.app. If macOS says it is from an unidentified developer, right-click it, choose Open, then choose Open again.', 'Open the app and start a scan.'],
+        good: ['Version 1.0.0.', 'Needs macOS 11 or later. Runs on Apple silicon and Intel Macs.', 'It includes its own runtime, so you do not need to install anything else.', 'The zip is about 55 MB. It is hosted on catbox.moe because my own download page has a 25 MB limit for one file.'],
+        dl: { href: 'https://files.catbox.moe/070i96.zip', label: 'Download for Mac' }
       },
       lorex: {
         name: 'Lorex DVR Viewer', tag: 'Web app', color: '#f472b6', initial: 'L',
@@ -246,10 +250,10 @@
       },
       kioskos: {
         name: 'kioskOS', tag: 'Linux system', color: '#34d399', initial: 'K',
-        short: 'A tiny Linux system for an Intel iMac. It starts straight into full-screen Chrome from a USB stick.',
-        about: 'kioskOS is a tiny Linux system for an Intel iMac. It starts straight into full-screen Chrome from a USB stick. There is no desktop, no installer and no other apps.',
-        bullets: ['Starts straight into full-screen Chrome.', 'Runs from a USB stick on an Intel iMac.', 'No desktop and no other apps.'],
-        good: ['The system file is over 1 GB, so it cannot go on this download page.', 'There is no download button yet.']
+        short: 'A small Linux system that starts straight into full-screen Chrome from a USB stick. For Intel Macs.',
+        about: 'kioskOS (Chrome Kiosk for Intel iMac) is a small Debian 13 Linux system that boots straight into full-screen Google Chrome. It runs from a USB stick, with no desktop, no installer and no other apps. Chrome opens on the Google home page.',
+        bullets: ['Starts straight into full-screen Chrome.', 'Runs from a USB stick on 64-bit Intel Macs and standard BIOS PCs.', 'No desktop, no installer and no other apps.', 'Saves Chrome logins, cookies and Wi-Fi connections on the USB stick.'],
+        good: ['The system file is about 1.2 GB, so it cannot go on this download page.', 'There is no download button yet.']
       },
       vmedia: {
         name: 'V-Media TV', tag: 'Mac app', color: '#fb7185', initial: 'V',
