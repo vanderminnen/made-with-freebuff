@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0b0f">
+<title>Made with Freebuff — Chris Vanderminnen</title>
+<meta name="description" content="Details, install steps and downloads for a project Chris Vanderminnen built with Freebuff.">
+<link rel="canonical" href="https://vanderminnen.github.io/made-with-freebuff/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Made with Freebuff — Chris Vanderminnen">
+<meta property="og:description" content="A gallery of the apps, tools and websites I have built with Freebuff.">
+<meta property="og:url" content="https://vanderminnen.github.io/made-with-freebuff/">
+<meta property="og:image" content="https://vanderminnen.freebuff.site/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Made with Freebuff — Chris Vanderminnen">
+<meta name="twitter:description" content="A gallery of the apps, tools and websites I have built with Freebuff.">
+<meta name="twitter:image" content="https://vanderminnen.freebuff.site/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%236c8cff'/%3E%3Cpath d='M18 44 L32 16 L46 44' stroke='%230a0b0f' stroke-width='7' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #0a0b0f;
+    --card: #12141b;
+    --card-hover: #171a23;
+    --line: rgba(255, 255, 255, 0.08);
+    --line-strong: rgba(255, 255, 255, 0.16);
+    --ink: #f2f4f8;
+    --muted: #9aa3b5;
+    --accent: #7c9bff;
+    --accent-soft: rgba(124, 155, 255, 0.12);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--ink);
+    background:
+      radial-gradient(900px 500px at 50% -140px, rgba(124, 155, 255, 0.22), transparent 70%),
+      radial-gradient(700px 400px at 100% 0%, rgba(126, 231, 205, 0.08), transparent 70%),
+      var(--bg);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    min-height: 100vh;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 22px; }
+  .topbar { padding: 28px 0 0; }
+  .back { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+  .back:hover { color: var(--ink); }
+  header { padding: 30px 0 8px; }
+  .head { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+  .icon {
+    width: 80px;
+    height: 80px;
+    flex: none;
+    border-radius: 19px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 34px;
+    color: #0a0b0f;
+    background: var(--c, #7c9bff);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 8px 22px rgba(0, 0, 0, 0.35);
+  }
+  img.icon { object-fit: contain; background: transparent; }
+  .tag {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 4px 10px;
+    margin-bottom: 8px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 40px); letter-spacing: -0.02em; line-height: 1.1; margin: 0; font-weight: 700; }
+  .lede { color: var(--muted); font-size: 17px; margin: 0 0 20px; max-width: 620px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 8px; }
+  .action {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #0a0b0f;
+    background: var(--accent);
+    text-decoration: none;
+    border-radius: 999px;
+    padding: 10px 18px;
+    transition: filter .15s ease, transform .15s ease;
+  }
+  .action:hover { filter: brightness(1.08); transform: translateY(-1px); }
+  .action.ghost { color: var(--ink); background: transparent; border: 1px solid var(--line-strong); }
+  .action.ghost:hover { background: rgba(255, 255, 255, 0.06); }
+  .action svg { width: 14px; height: 14px; }
+  main { padding: 10px 0 20px; }
+  .box {
+    margin-top: 18px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 24px 26px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  }
+  .box h2 { font-size: 18px; letter-spacing: -0.01em; margin: 0 0 10px; font-weight: 650; }
+  .box p { color: var(--muted); font-size: 15px; margin: 0 0 12px; }
+  .box p:last-child { margin-bottom: 0; }
+  .box ul, .box ol { margin: 0; padding-left: 22px; color: var(--muted); font-size: 15px; }
+  .box li { margin-bottom: 6px; }
+  .box li:last-child { margin-bottom: 0; }
+  .box li b { color: var(--ink); font-weight: 600; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 14px; }
+  .note b { color: var(--ink); font-weight: 600; }
+  footer { text-align: center; color: var(--muted); font-size: 13px; padding: 36px 0 52px; line-height: 1.9; }
+  footer a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  footer .dot { opacity: 0.5; padding: 0 6px; }
+  .missing { text-align: center; padding: 60px 0; }
+  .missing h1 { margin-bottom: 12px; }
+  .missing p { color: var(--muted); margin: 0 0 22px; }
+  @media (prefers-reduced-motion: reduce) { .action { transition: none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar"><a class="back" href="./">&larr; All projects</a></div>
+    <div id="app"></div>
+    <footer>
+      Built by Chris Vanderminnen with Freebuff.<br>
+      Last updated December 31, 2026<span id="visitwrap" hidden><span class="dot">&middot;</span>Visits to this page: <span id="visits"></span></span>
+    </footer>
+  </div>
+
+  <script>
+  (function () {
+    var DOWN = 'https://vanderminnen.freebuff.site/';
+    var ICONS = DOWN + 'icons/';
+    var DL_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>';
+    var OPEN_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4h6v6M20 4l-9 9M10 6H5a1 1 0 00-1 1v12a1 1 0 001 1h12a1 1 0 001-1v-5"/></svg>';
+
+    var UNSIGNED = 'Open the app. If macOS says it is from an unidentified developer, right-click the app (or Control-click), choose Open, then choose Open again.';
+
+    var APPS = {
+      fontdesk: {
+        name: 'FontDesk', tag: 'Mac app', icon: 'fontdesk.png',
+        short: 'A font manager for your Mac. See every font you have, preview it, sort it into sets and convert files.',
+        about: 'FontDesk is a font manager for your Mac. It shows every font you have in one place, so you can find the right one, see how it looks, and keep your fonts in order.',
+        bullets: ['See all the fonts on your Mac in a list.', 'Preview a font with your own words.', 'Sort fonts into sets and turn sets on and off.', 'Convert font files to other formats.'],
+        install: ['Download the DMG file and open it.', 'Drag FontDesk to the Applications folder.', UNSIGNED],
+        good: ['Version 1.0.', 'Needs macOS 13 or later.'],
+        dl: { href: 'https://github.com/vanderminnen/FontDesk/releases/download/v1.0/FontDesk-1.0.dmg', label: 'Download for Mac' }
+      },
+      bluray: {
+        name: 'Blu-ray Ripper', tag: 'Mac app', icon: 'bluray.png',
+        short: 'Unlocks your own Blu-ray discs and saves the films as MP4 files to watch on Apple TV.',
+        about: 'Blu-ray Ripper unlocks your own Blu-ray discs and saves the films as MP4 files, so you can watch them on Apple TV or on another device in your home.',
+        bullets: ['Saves films from your own Blu-ray discs as MP4 files.', 'Makes files that play well on Apple TV.'],
+        install: ['Download the DMG file and open it.', 'Drag the app to the Applications folder.', 'The app uses HandBrakeCLI, ffmpeg, ffprobe and MakeMKV. Install those on the Mac first.', UNSIGNED],
+        good: ['Version 1.1.', 'Only use it on discs you own.'],
+        dl: { href: DOWN + 'Blu-ray-Ripper.dmg', label: 'Download for Mac' }
+      },
+      drivecloner: {
+        name: 'Drive Cloner', tag: 'Mac app', icon: 'drivecloner.png',
+        short: 'Copies a whole drive to another drive, saves a backup as a disk image, makes USB sticks and checks disk health.',
+        about: 'Drive Cloner makes a complete copy of a drive, block by block, including the partition table and the files that start the computer. It does not look at the file system, so it copies macOS, Windows and Linux drives the same way.',
+        bullets: ['Copy one drive to another drive, block by block.', 'Save a backup of a drive as a disk image file.', 'Make USB sticks.', 'Check the health of a disk.'],
+        install: ['Download the DMG file and open it.', 'Drag Drive Cloner to the Applications folder.', UNSIGNED],
+        good: ['Version 1.0.', 'Runs on Apple silicon and Intel Macs with macOS 13 or later.'],
+        dl: { href: DOWN + 'DriveCloner-1.0.dmg', label: 'Download for Mac' }
+      },
+      antenna: {
+        name: 'Antenna PVR', tag: 'TV recorder', color: '#2dd4bf', initial: 'A',
+        short: 'Records free TV from an HDHomeRun antenna tuner. Watch live in a web browser, record shows and skip the ads.',
+        about: 'Antenna PVR turns your Mac into a recorder for free TV. It works with an HDHomeRun antenna tuner on your home network. You watch live TV in a web browser, record shows, and play recordings on your TV. Everything runs on your Mac. There is no account and no cloud service.',
+        bullets: ['Watch live over-the-air TV in a web browser.', 'Record shows to disk in their original quality.', 'Pause live TV, then pick up where you left off.', 'Skips commercials that it finds.', 'Play recordings on Roku and Apple TV on your home network.'],
+        install: ['Download the installer zip and unzip it.', 'Double-click install.command. If macOS refuses to open it, right-click it and choose Open.', 'The installer sets up the free tools it needs, copies the app to your Applications folder, adds a login service and opens the browser.', 'In the app, open Dashboard, choose Tuner, then Look for new hardware and pick your tuner.'],
+        good: ['Needs an HDHomeRun tuner on the same home network.', 'Needs internet access for the free TV guide.', 'A channel that the tuner marks as copy-protected cannot be watched or recorded. The app tells you when that happens.'],
+        dl: { href: DOWN + 'antenna-pvr-installer.zip', label: 'Download installer' }
+      },
+      tankstick: {
+        name: 'X-Arcade Tankstick Setup', tag: 'Joystick setup', icon: 'tankstick.png',
+        short: 'A small panel that sets up the X-Arcade Tankstick joystick to work with OpenEmu on a Mac.',
+        about: 'X-Arcade Tankstick Setup is a small control panel for your Mac. It sets up the X-Arcade Tankstick joystick and buttons so they work with OpenEmu, the retro game emulator.',
+        bullets: ['Sets up the stick and buttons for OpenEmu.', 'Keeps the setup in one small panel, so you do not need to edit settings by hand.'],
+        install: ['Download the DMG file and open it.', 'Drag the setup panel to the Applications folder.', 'Open the panel and follow the steps on screen.', UNSIGNED],
+        good: ['Needs OpenEmu and an X-Arcade Tankstick.'],
+        dl: { href: DOWN + 'Tankstick-Control-Panel.dmg', label: 'Download for Mac' }
+      },
+      whatthepuck: {
+        name: 'WhatThePUCK', tag: 'Website', color: '#60a5fa', initial: 'W',
+        short: 'A free hockey hub with today\'s NHL games, live scores, standings, team pages and where to watch or listen.',
+        about: 'WhatThePUCK is a free hockey hub for NHL fans. It gathers today\'s games, live scores, standings and team pages in one place, and tells you where to watch or listen. It is free and has no ads.',
+        bullets: ['Today\'s NHL games in one list.', 'Live scores and standings.', 'Team pages.', 'Where to watch or listen.'],
+        good: ['Open it in any web browser. No app to install.'],
+        open: { href: 'https://whatthepuck.com/', label: 'Open website' }
+      },
+      amperodesk: {
+        name: 'AmperoDesk', tag: 'Mac app', icon: 'amperodesk.png',
+        short: 'A Mac app for Hotone Ampero guitar pedals. Edit and arrange your sounds from the computer over Bluetooth.',
+        about: 'AmperoDesk is a Mac app for Hotone Ampero guitar gear. It connects over Bluetooth to an Ampero Control footswitch and an Ampero II Stomp, so you can edit and arrange your sounds from the computer.',
+        bullets: ['Connect to your Ampero gear over Bluetooth.', 'Edit effects and arrange your signal chain on screen.', 'Work with banks, footswitch menus and global settings.', 'Back up and restore your sounds.', 'Keep your tones in a library on the Mac.'],
+        install: ['Download the DMG file and open it.', 'Drag AmperoDesk to the Applications folder.', 'Open the app and allow Bluetooth when macOS asks.', UNSIGNED],
+        good: ['Version 1.0.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.'],
+        dl: { href: DOWN + 'AmperoDesk-1.0.0.dmg', label: 'Download installer' }
+      },
+      alesis: {
+        name: 'Alesis SR-18 Editor', tag: 'Mac app', color: '#f59e0b', initial: 'A',
+        short: 'An editor and sound librarian for the Alesis SR-18 drum machine, so you can edit and keep your kits on a Mac.',
+        about: 'Alesis SR-18 Editor is an editor and sound librarian for the Alesis SR-18 drum machine. It lets you edit kits and keep your own kits on a Mac, instead of working only on the small screen of the machine.',
+        bullets: ['Edit Alesis SR-18 kits from the computer.', 'Keep your kits in a library on the Mac.'],
+        good: ['There is no download for this one yet.']
+      },
+      jv880: {
+        name: 'Roland JV-880 Editor', tag: 'Mac app', icon: 'jv880.png',
+        short: 'An editor and librarian for the Roland JV-880 synth. Change sounds and store your own patches on a Mac.',
+        about: 'Roland JV-880 Editor is an editor and librarian for the Roland JV-880 synth. You can change sounds and store your own patches on a Mac.',
+        bullets: ['Edit Roland JV-880 sounds from the computer.', 'Store your own patches in a library.', 'Send patches to the synth.'],
+        good: ['The app is about 95 MB packed. That is over the 25 MB limit for one file on my download page, so there is no download button yet.']
+      },
+      timeclock: {
+        name: 'Timeclock', tag: 'Web app', color: '#a78bfa', initial: 'T',
+        short: 'An employee time clock. People clock in and out, and managers print clean timesheets.',
+        about: 'Timeclock is a web app for small teams. People clock in and out from a browser, and managers print clean timesheets.',
+        bullets: ['People clock in and out from a browser.', 'Managers see who is on the clock.', 'Managers print clean timesheets.'],
+        good: ['There is no public link for this one yet.']
+      },
+      lanscanner: {
+        name: 'Network Device Scanner', tag: 'Mac app', icon: 'lanscanner.png',
+        short: 'Shows the devices connected to your home network, so you can see what is online.',
+        about: 'Network Device Scanner looks at your home network and shows the devices that are connected to it, so you can see what is online.',
+        bullets: ['Shows the devices on your home network.', 'Lets you see what is online.'],
+        good: ['The app is about 55 MB packed. That is over the 25 MB limit for one file on my download page, so there is no download button yet.']
+      },
+      lorex: {
+        name: 'Lorex DVR Viewer', tag: 'Web app', color: '#f472b6', initial: 'L',
+        short: 'Watch live and recorded video from a Lorex security DVR in your web browser, with no cloud account.',
+        about: 'Lorex DVR Viewer shows your Lorex security cameras in a web browser on your computer. You see live video and recorded video on your own home network. There is no cloud account.',
+        bullets: ['A wall of all your cameras at once.', 'Pick which cameras to show and drag tiles to change the order.', 'Pan, tilt and zoom cameras that support it.', 'Play recorded video by camera and day.', 'Runs on your own computer, not in the cloud.'],
+        good: ['The app listens on port 8090 on your computer and home network, so a phone can open it too.', 'Each device types an access code once.', 'There is no public link for this one yet.']
+      },
+      kioskos: {
+        name: 'kioskOS', tag: 'Linux system', color: '#34d399', initial: 'K',
+        short: 'A tiny Linux system for an Intel iMac. It starts straight into full-screen Chrome from a USB stick.',
+        about: 'kioskOS is a tiny Linux system for an Intel iMac. It starts straight into full-screen Chrome from a USB stick. There is no desktop, no installer and no other apps.',
+        bullets: ['Starts straight into full-screen Chrome.', 'Runs from a USB stick on an Intel iMac.', 'No desktop and no other apps.'],
+        good: ['The system file is over 1 GB, so it cannot go on this download page.', 'There is no download button yet.']
+      },
+      vmedia: {
+        name: 'V-Media TV', tag: 'Mac app', color: '#fb7185', initial: 'V',
+        short: 'A Mac app to watch VMedia TV channels on your computer.',
+        about: 'V-Media TV is a Mac app to watch VMedia TV channels on your computer.',
+        bullets: ['Watch VMedia TV channels on a Mac.'],
+        good: ['There is no download for this one yet.']
+      }
+    };
+
+    function esc(s) {
+      return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    var params = new URLSearchParams(location.search);
+    var slug = (params.get('app') || '').toLowerCase();
+    var app = APPS[slug];
+    var root = document.getElementById('app');
+
+    if (!app) {
+      document.title = 'Project not found — Made with Freebuff';
+      root.innerHTML = '<div class="missing"><h1>Project not found</h1><p>That project is not on the page.</p><a class="action" href="./">&larr; All projects</a></div>';
+      return;
+    }
+
+    document.title = app.name + ' — Made with Freebuff';
+    var desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute('content', app.short);
+    var ogt = document.querySelector('meta[property="og:title"]');
+    if (ogt) ogt.setAttribute('content', app.name + ' — Made with Freebuff');
+    var ogd = document.querySelector('meta[property="og:description"]');
+    if (ogd) ogd.setAttribute('content', app.short);
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (canonical) canonical.setAttribute('href', 'https://vanderminnen.github.io/made-with-freebuff/project.html?app=' + encodeURIComponent(slug));
+
+    var iconHtml = app.icon
+      ? '<img class="icon" src="' + ICONS + app.icon + '" alt="" width="80" height="80">'
+      : '<span class="icon" style="--c:' + app.color + '" aria-hidden="true">' + esc(app.initial) + '</span>';
+
+    var html = '';
+    html += '<header><div class="head">' + iconHtml + '<div><span class="tag">' + esc(app.tag) + '</span><h1>' + esc(app.name) + '</h1></div></div>';
+    html += '<p class="lede">' + esc(app.short) + '</p>';
+
+    if (app.dl || app.open) {
+      html += '<div class="actions">';
+      if (app.dl) html += '<a class="action" href="' + app.dl.href + '">' + DL_ICON + esc(app.dl.label) + '</a>';
+      if (app.open) html += '<a class="action ghost" href="' + app.open.href + '">' + OPEN_ICON + esc(app.open.label) + '</a>';
+      html += '</div>';
+    }
+    html += '</header><main>';
+
+    html += '<section class="box"><h2>What it does</h2><p>' + esc(app.about) + '</p>';
+    if (app.bullets && app.bullets.length) {
+      html += '<ul>' + app.bullets.map(function (b) { return '<li>' + esc(b) + '</li>'; }).join('') + '</ul>';
+    }
+    html += '</section>';
+
+    if (app.install && app.install.length) {
+      html += '<section class="box"><h2>How to install</h2><ol>' + app.install.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ol></section>';
+    }
+
+    if (app.good && app.good.length) {
+      html += '<section class="box"><h2>Good to know</h2><ul>' + app.good.map(function (s) { return '<li>' + esc(s) + '</li>'; }).join('') + '</ul></section>';
+    }
+
+    html += '</main>';
+    root.innerHTML = html;
+
+    var el = document.getElementById('visits');
+    fetch('https://abacus.jasoncameron.dev/hit/vanderminnen-made-with-freebuff/' + encodeURIComponent(slug), { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && typeof d.value === 'number') {
+          el.textContent = d.value.toLocaleString();
+          document.getElementById('visitwrap').hidden = false;
+        }
+      })
+      .catch(function () {});
+  })();
+  </script>
+</body>
+</html>
