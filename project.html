@@ -168,11 +168,11 @@
       },
       drivecloner: {
         name: 'Drive Cloner', tag: 'Mac app', icon: 'drivecloner.png',
-        short: 'Copies a whole drive to another drive, saves a backup as a disk image, makes USB sticks and checks disk health.',
-        about: 'Drive Cloner makes a complete copy of a drive, block by block, including the partition table and the files that start the computer. It does not look at the file system, so it copies macOS, Windows and Linux drives the same way.',
-        bullets: ['Copy one drive to another drive, block by block.', 'Save a backup of a drive as a disk image file.', 'Make USB sticks.', 'Check the health of a disk.'],
+        short: 'Copies one drive to another, saves drives as disk image files for virtual machines, makes USB sticks, checks and repairs disks, and downloads Linux, Windows and macOS installers.',
+        about: 'Drive Cloner makes a complete copy of a drive, block by block, including the partition table and the files that start the computer. It does not look at the file system, so it copies macOS, Windows and Linux drives the same way. The window has five tabs: Disk Clone, Disk Image, USB Stick, Disk Repair and Downloads.',
+        bullets: ['Disk Clone: copy one drive to another, block by block. It checks every byte after the copy by default.', 'Disk Image: save a drive as an image file for a virtual machine: raw .img, raw .iso, .qcow2, .vmdk, .vdi or .vhdx.', 'USB Stick: copy a drive, or write a .iso or .dmg image file, to a USB stick.', 'Disk Repair: verify or repair a disk or volume, and see disk information and SMART health.', 'Downloads: download Linux ISOs, official Windows 10 and 11 ISOs from Microsoft, or macOS installers with Mist.', 'Browse Files: right-click a drive to look at its files and copy a file or folder to another drive, a mounted NAS or a network server.', 'Check for Updates in the menu asks GitHub for the newest release and offers a download when a newer version exists.'],
         install: ['Download the DMG file and open it.', 'Drag Drive Cloner to the Applications folder.', UNSIGNED],
-        good: ['Version 1.0.', 'Runs on Apple silicon and Intel Macs with macOS 13 or later.'],
+        good: ['Version 1.0.', 'Runs on Apple silicon and Intel Macs with macOS 13 or later.', 'Converting a disk image to .qcow2, .vmdk, .vdi or .vhdx needs qemu-img, which comes with UTM or Homebrew.', 'macOS installer downloads need the free Mist tools. Windows ISO downloads need internet access. Some tools are not included with Drive Cloner.'],
         dl: { href: DOWN + 'DriveCloner-1.0.dmg', label: 'Download for Mac' }
       },
       antenna: {
