@@ -187,7 +187,7 @@
       tankstick: {
         name: 'X-Arcade Tankstick Setup', tag: 'Joystick setup', icon: 'tankstick.png',
         short: 'A small panel that sets up the X-Arcade Tankstick joystick to work with OpenEmu on a Mac.',
-        about: 'X-Arcade Tankstick Setup is a small control panel for your Mac. It works with OpenEmu, the retro game emulator.',
+        about: 'X-Arcade Tankstick Setup is a small control panel for your Mac. It sets up the X-Arcade Tankstick joystick and buttons so they work with OpenEmu, the retro game emulator.',
         bullets: ['Sets up the stick and buttons for OpenEmu.', 'Keeps the setup in one small panel, so you do not need to edit settings by hand.'],
         install: ['Download the DMG file and open it.', 'Drag the setup panel to the Applications folder.', 'Open the panel and follow the steps on screen.', UNSIGNED],
         good: ['Needs OpenEmu and an X-Arcade Tankstick.'],
@@ -197,7 +197,7 @@
         name: 'WhatThePUCK', tag: 'Website', color: '#60a5fa', initial: 'W',
         short: 'A free hockey hub with today\'s NHL games, live scores, standings, team pages and where to watch or listen.',
         about: 'WhatThePUCK is a free hockey hub for NHL fans. It gathers today\'s games, live scores, standings and team pages in one place, and tells you where to watch or listen. It is free and has no ads.',
-        bullets: ['Today\'s NHL games in one list.', 'Live scores and standings.', 'Where to watch or listen.'],
+        bullets: ['Today\'s NHL games in one list.', 'Live scores and standings.', 'Team pages.', 'Where to watch or listen.'],
         good: ['Open it in any web browser. No app to install.'],
         open: { href: 'https://whatthepuck.freebuff.site/', label: 'Open website' }
       },
@@ -207,7 +207,7 @@
         about: 'AmperoDesk is a Mac app for Hotone Ampero guitar gear. It connects over Bluetooth to an Ampero Control footswitch and an Ampero II Stomp, so you can edit and arrange your sounds from the computer.',
         bullets: ['Connect to your Ampero gear over Bluetooth.', 'Edit effects and arrange your signal chain on screen.', 'Work with banks, footswitch menus and global settings.', 'Back up and restore your sounds.', 'Keep your tones in a library on the Mac.'],
         install: ['Download the DMG file and open it.', 'Drag AmperoDesk to the Applications folder.', 'Open the app and allow Bluetooth when macOS asks.', UNSIGNED],
-        good: ['Version 1.0.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.', 'The app has a built-in manual and checks GitHub for a newer version.'],
+        good: ['Version 1.1.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.', 'The app has a built-in manual and checks GitHub for a newer version.'],
         dl: { href: 'https://github.com/vanderminnen/AmperoDesk/releases/download/v1.1.0/AmperoDesk-1.1.0.dmg', label: 'Download installer', repo: 'vanderminnen/AmperoDesk' }
       },
       alesis: {
@@ -229,7 +229,7 @@
         name: 'Timeclock', tag: 'Web app', color: '#a78bfa', initial: 'T',
         short: 'An employee time clock. People clock in and out from a browser, and managers fix punches and print pay-period reports.',
         about: 'Timeclock is an employee time clock for a small business. It runs on a Mac in the office, and people clock in and out from a web browser on any computer, tablet or phone on the same network. No internet connection is needed.',
-        bullets: ['People clock in and out as many times as they need, and can take breaks.', 'Managers add and remove employee accounts and fix forgotten or wrong punches.', 'Managers add paid holidays and set break, rounding and overtime rules.', 'Managers print the report or download a CSV for payroll.', 'A shared tablet page (kiosk) lets people clock in with a PIN.'],
+        bullets: ['People clock in and out as many times as they need, and can take breaks.', 'Managers add and remove employee accounts and fix forgotten or wrong punches.', 'Managers add paid holidays and set break, rounding and overtime rules.', 'Pay-period reports show each day and a total per employee, with overtime and weekend or holiday pay.', 'Managers print the report or download a CSV for payroll.', 'A shared tablet page (kiosk) lets people clock in with a PIN.'],
         good: ['There is no public link for this one yet.', 'It runs on the local network. The folder includes a Mac installer and a Docker setup.']
       },
       lanscanner: {
@@ -251,7 +251,7 @@
       kioskos: {
         name: 'kioskOS', tag: 'Linux system', color: '#34d399', initial: 'K',
         short: 'A small Linux system that starts straight into full-screen Chrome from a USB stick. For Intel Macs.',
-        about: 'kioskOS (Chrome Kiosk for Intel iMac) is a small Debian 13 Linux system that boots straight into full-screen Google Chrome. It runs on a USB stick, with no desktop, no installer and no other apps. Chrome opens on the Google home page.',
+        about: 'kioskOS (Chrome Kiosk for Intel iMac) is a small Debian 13 Linux system that boots straight into full-screen Google Chrome. It runs from a USB stick, with no desktop, no installer and no other apps. Chrome opens on the Google home page.',
         bullets: ['Starts straight into full-screen Chrome.', 'Runs from a USB stick on 64-bit Intel Macs and standard BIOS PCs.', 'No desktop, no installer and no other apps.', 'Saves Chrome logins, cookies and Wi-Fi connections on the USB stick.'],
         good: ['The system file is about 1.2 GB, so it cannot go on this download page.', 'There is no download button yet.']
       },
@@ -290,7 +290,7 @@
     if (canonical) canonical.setAttribute('href', 'https://vanderminnen.github.io/made-with-freebuff/project.html?app=' + encodeURIComponent(slug));
 
     var iconHtml = app.icon
-      ? '<img class="icon" src="' + ICONS + app.icon + '" alt="" width="80" height="80" loading="lazy">'
+      ? '<img class="icon" src="' + ICONS + app.icon + '" alt="" width="80" height="80">'
       : '<span class="icon" style="--c:' + app.color + '" aria-hidden="true">' + esc(app.initial) + '</span>';
 
     var html = '';
