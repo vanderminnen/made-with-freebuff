@@ -133,7 +133,7 @@
     <div id="app"></div>
     <footer>
       Built by Chris Vanderminnen with Freebuff.<br>
-      Last updated January 1, 2027<span id="visitwrap" hidden><span class="dot">&middot;</span>Visits to this page: <span id="visits"></span></span>
+      Last updated January 2, 2027<span id="visitwrap" hidden><span class="dot">&middot;</span>Visits to this page: <span id="visits"></span></span>
     </footer>
   </div>
 
@@ -161,10 +161,10 @@
         name: 'Blu-ray Ripper', tag: 'Mac app', icon: 'bluray.png',
         short: 'Unlocks your own Blu-ray discs and saves the films as MP4 files to watch on Apple TV.',
         about: 'Blu-ray Ripper unlocks your own Blu-ray discs and saves the films as MP4 files, so you can watch them on Apple TV or on another device in your home.',
-        bullets: ['Saves films from your own Blu-ray discs as MP4 files.', 'Makes files that play well on Apple TV.'],
+        bullets: ['Scan a disc and list its titles.', 'Saves films from your own Blu-ray discs as MP4 files or MKV files, with video size and audio options.', 'Makes files that play well on Apple TV.', 'Watch a disc title inside the app.'],
         install: ['Download the DMG file and open it.', 'Drag the app to the Applications folder.', 'The app uses HandBrakeCLI, ffmpeg, ffprobe and MakeMKV. Install those on the Mac first.', UNSIGNED],
-        good: ['Version 1.1.', 'Only use it on discs you own.'],
-        dl: { href: DOWN + 'Blu-ray-Ripper.dmg', label: 'Download for Mac' }
+        good: ['Version 1.3.', 'Only use it on discs you own.', 'Check for Updates is in the app menu.'],
+        dl: { href: 'https://github.com/vanderminnen/Blu-ray-Ripper/releases/download/v1.3/Blu-ray.Ripper.dmg', label: 'Download for Mac' }
       },
       drivecloner: {
         name: 'Drive Cloner', tag: 'Mac app', icon: 'drivecloner.png',
@@ -173,7 +173,7 @@
         bullets: ['Disk Clone: copy one drive to another, block by block. It checks every byte after the copy by default.', 'Disk Image: save a drive as an image file for a virtual machine: raw .img, raw .iso, .qcow2, .vmdk, .vdi or .vhdx.', 'USB Stick: copy a drive, or write a .iso or .dmg image file, to a USB stick.', 'Disk Repair: verify or repair a disk or volume, and see disk information and SMART health.', 'Downloads: download Linux ISOs, official Windows 10 and 11 ISOs from Microsoft, or macOS installers with Mist.', 'Browse Files: right-click a drive to look at its files and copy a file or folder to another drive, a mounted NAS or a network server.', 'Check for Updates in the menu asks GitHub for the newest release and offers a download when a newer version exists.'],
         install: ['Download the DMG file and open it.', 'Drag Drive Cloner to the Applications folder.', UNSIGNED],
         good: ['Version 1.0.', 'Runs on Apple silicon and Intel Macs with macOS 13 or later.', 'Converting a disk image to .qcow2, .vmdk, .vdi or .vhdx needs qemu-img, which comes with UTM or Homebrew.', 'macOS installer downloads need the free Mist tools. Windows ISO downloads need internet access. Some tools are not included with Drive Cloner.'],
-        dl: { href: DOWN + 'DriveCloner-1.0.dmg', label: 'Download for Mac' }
+        dl: { href: 'https://github.com/vanderminnen/DriveClone/releases/download/v1.0.0/DriveCloner-1.0.dmg', label: 'Download for Mac' }
       },
       antenna: {
         name: 'Antenna PVR', tag: 'TV recorder', color: '#2dd4bf', initial: 'A',
@@ -207,8 +207,8 @@
         about: 'AmperoDesk is a Mac app for Hotone Ampero guitar gear. It connects over Bluetooth to an Ampero Control footswitch and an Ampero II Stomp, so you can edit and arrange your sounds from the computer.',
         bullets: ['Connect to your Ampero gear over Bluetooth.', 'Edit effects and arrange your signal chain on screen.', 'Work with banks, footswitch menus and global settings.', 'Back up and restore your sounds.', 'Keep your tones in a library on the Mac.'],
         install: ['Download the DMG file and open it.', 'Drag AmperoDesk to the Applications folder.', 'Open the app and allow Bluetooth when macOS asks.', UNSIGNED],
-        good: ['Version 1.0.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.'],
-        dl: { href: DOWN + 'AmperoDesk-1.0.0.dmg', label: 'Download installer' }
+        good: ['Version 1.1.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.', 'The app has a built-in manual and checks GitHub for a newer version.'],
+        dl: { href: 'https://github.com/vanderminnen/AmperoDesk/releases/download/v1.1.0/AmperoDesk-1.1.0.dmg', label: 'Download installer' }
       },
       alesis: {
         name: 'Alesis SR-18 Editor', tag: 'Mac app', color: '#f59e0b', initial: 'A',
@@ -236,10 +236,10 @@
         name: 'Network Device Scanner', tag: 'Mac app', icon: 'lanscanner.png',
         short: 'Shows every device on your home network with its address, hardware make and name.',
         about: 'Network Device Scanner (LAN Scanner) looks at your local network and shows every device it can find on one page. It only shows what it can discover, and it says what it could not read and why.',
-        bullets: ['Shows each device with its IP address, MAC address, hardware vendor and hostnames.', 'Draws a network map from the real scan data.', 'Reads managed switch port tables over SNMP, plus LLDP/CDP neighbours.', 'Lets you add your own labels for devices (name, room, note).', 'Prints the network map and the device list.'],
-        install: ['Download the zip file and unzip it.', 'Open LAN Scanner.app. If macOS says it is from an unidentified developer, right-click it, choose Open, then choose Open again.', 'Open the app and start a scan.'],
-        good: ['Version 1.0.0.', 'Needs macOS 11 or later. Runs on Apple silicon and Intel Macs.', 'It includes its own runtime, so you do not need to install anything else.', 'The zip is about 55 MB. It is hosted on catbox.moe because my own download page has a 25 MB limit for one file.'],
-        dl: { href: 'https://files.catbox.moe/070i96.zip', label: 'Download for Mac' }
+        bullets: ['Shows each device with its IP address, MAC address, hardware vendor and hostnames.', 'Draws a network map from the real scan data.', 'Reads managed switch port tables over SNMP, plus LLDP/CDP neighbours.', 'Shows Wi-Fi access points and the devices connected to them (Linksys Velop, UniFi Network and TP-Link Omada).', 'Right-click a device on the map to open its web page and sign in.', 'Runs a security scan and makes an HTML report of possible problems and how to fix them.', 'Lets you add your own labels for devices (name, room, note).', 'Prints the network map and the device list.'],
+        install: ['Download the DMG file and open it.', 'Drag LAN Scanner to the Applications folder.', 'Open the app. If macOS says it is from an unidentified developer, right-click the app (or Control-click), choose Open, then choose Open again.', 'Start a scan.'],
+        good: ['Version 1.4.0.', 'Needs macOS 11 or later. Runs on Apple silicon and Intel Macs.', 'It includes its own runtime, so you do not need to install anything else.', 'The DMG file is about 58 MB.'],
+        dl: { href: 'https://github.com/vanderminnen/NetScan/releases/download/v1.4.0/LAN.Scanner.dmg', label: 'Download for Mac' }
       },
       lorex: {
         name: 'Lorex DVR Viewer', tag: 'Web app', color: '#f472b6', initial: 'L',
