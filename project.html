@@ -154,7 +154,7 @@
         about: 'FontDesk is a font manager for your Mac. It shows every font you have in one place, so you can find the right one, see how it looks, and keep your fonts in order.',
         bullets: ['See all the fonts on your Mac in a list.', 'Preview a font with your own words.', 'Sort fonts into sets and turn sets on and off.', 'Convert font files to other formats.'],
         install: ['Download the DMG file and open it.', 'Drag FontDesk to the Applications folder.', UNSIGNED],
-        good: ['Version 1.0.', 'Needs macOS 13 or later.'],
+        good: ['Version 1.0.', 'Needs macOS 14 or later.', 'Runs on Intel and Apple silicon Macs. On Apple silicon Macs, font conversion needs Rosetta 2.'],
         dl: { href: 'https://github.com/vanderminnen/FontDesk/releases/download/v1.0/FontDesk-1.0.dmg', label: 'Download for Mac', repo: 'vanderminnen/FontDesk' }
       },
       bluray: {
@@ -203,10 +203,10 @@
       },
       amperodesk: {
         name: 'AmperoDesk', tag: 'Mac app', icon: 'amperodesk.png',
-        short: 'A Mac app for Hotone Ampero guitar pedals. Edit and arrange your sounds from the computer over Bluetooth.',
-        about: 'AmperoDesk is a Mac app for Hotone Ampero guitar gear. It connects over Bluetooth to an Ampero Control footswitch and an Ampero II Stomp, so you can edit and arrange your sounds from the computer.',
-        bullets: ['Connect to your Ampero gear over Bluetooth.', 'Edit effects and arrange your signal chain on screen.', 'Work with banks, footswitch menus and global settings.', 'Back up and restore your sounds.', 'Keep your tones in a library on the Mac.'],
-        install: ['Download the DMG file and open it.', 'Drag AmperoDesk to the Applications folder.', 'Open the app and allow Bluetooth when macOS asks.', UNSIGNED],
+        short: 'A Mac app for Hotone Ampero guitar pedals. Edit and arrange your sounds from the computer over Bluetooth and USB.',
+        about: 'AmperoDesk is a Mac app for Hotone Ampero guitar gear. It connects over Bluetooth to an Ampero Control footswitch and over USB MIDI to an Ampero II Stomp, so you can edit and arrange your sounds from the computer.',
+        bullets: ['Connect to an Ampero Control over Bluetooth, and an Ampero II Stomp over USB MIDI.', 'Edit effects and arrange your signal chain on screen.', 'Work with banks, footswitch menus and global settings.', 'Back up and restore your sounds.', 'Keep your tones in a library on the Mac.'],
+        install: ['Download the DMG file and open it.', 'Drag AmperoDesk to the Applications folder.', 'Open the app. Allow Bluetooth when macOS asks, and connect the Ampero II Stomp with a USB cable.', UNSIGNED],
         good: ['Version 1.1.0.', 'Needs macOS 13 or later, and an Ampero Control or Ampero II Stomp.', 'The app has a built-in manual and checks GitHub for a newer version.'],
         dl: { href: 'https://github.com/vanderminnen/AmperoDesk/releases/download/v1.1.0/AmperoDesk-1.1.0.dmg', label: 'Download installer', repo: 'vanderminnen/AmperoDesk' }
       },
@@ -238,8 +238,8 @@
         about: 'Network Device Scanner (LAN Scanner) looks at your local network and shows every device it can find on one page. It only shows what it can discover, and it says what it could not read and why.',
         bullets: ['Shows each device with its IP address, MAC address, hardware vendor and hostnames.', 'Draws a network map from the real scan data.', 'Reads managed switch port tables over SNMP, plus LLDP/CDP neighbours.', 'Shows Wi-Fi access points and the devices connected to them (Linksys Velop, UniFi Network and TP-Link Omada).', 'Right-click a device on the map to open its web page and sign in.', 'Runs a security scan and makes an HTML report of possible problems and how to fix them.', 'Lets you add your own labels for devices (name, room, note).', 'Prints the network map and the device list.'],
         install: ['Download the DMG file and open it.', 'Drag LAN Scanner to the Applications folder.', 'Open the app. If macOS says it is from an unidentified developer, right-click the app (or Control-click), choose Open, then choose Open again.', 'Start a scan.'],
-        good: ['Version 1.4.0.', 'Needs macOS 11 or later. Runs on Apple silicon and Intel Macs.', 'It includes its own runtime, so you do not need to install anything else.', 'The DMG file is about 58 MB.'],
-        dl: { href: 'https://github.com/vanderminnen/NetScan/releases/download/v1.4.0/LAN.Scanner.dmg', label: 'Download for Mac', repo: 'vanderminnen/NetScan' }
+        good: ['Version 1.4.1.', 'Needs macOS 11 or later. Runs on Apple silicon and Intel Macs.', 'It includes its own runtime, so you do not need to install anything else.', 'The DMG file is about 58 MB.'],
+        dl: { href: 'https://github.com/vanderminnen/NetScan/releases/download/v1.4.1/LAN.Scanner.dmg', label: 'Download for Mac', repo: 'vanderminnen/NetScan' }
       },
       lorex: {
         name: 'Lorex DVR Viewer', tag: 'Web app', color: '#f472b6', initial: 'L',
